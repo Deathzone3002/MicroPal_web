@@ -1,0 +1,6 @@
+{
+  "version": "1.0.1",
+  "title": "Live Web Config & Reversed Name",
+  "url": "https://deathzone3002.github.io/MicroPal_web/MicroPal10_WebConfig.ino.bin",
+  "notes": "Adds live config.json sync so MicroPal updates its display name (laPorciM) directly from GitHub Pages."
+}
