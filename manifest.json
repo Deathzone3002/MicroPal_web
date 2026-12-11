@@ -1,0 +1,9 @@
+{
+  "product": "MicroPal",
+  "version": "1.0.0",
+  "title": "MicroPal base firmware",
+  "firmware_url": "https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/MicroPal-Updates/main/firmware/MicroPal.bin",
+  "md5": "",
+  "notes": "This is the base MicroPal firmware version. No newer OTA update is published yet. When you publish a newer release, use a version greater than 1.0.0 and add its firmware URL and release notes here.",
+  "published": "2026-12-11"
+}
