@@ -1,0 +1,13 @@
+Put the compiled MicroPal ESP8266 firmware binary in this folder and name it:
+
+    MicroPal.bin
+
+Recommended way:
+1. Open the exact firmware .ino in Arduino IDE.
+2. Select the same NodeMCU board and flash settings used by the device.
+3. Choose Sketch > Export Compiled Binary.
+4. Copy the resulting .bin file here and rename it MicroPal.bin.
+5. Commit/push this file to the public GitHub repository.
+
+Do not upload a .elf file. The OTA updater needs the application .bin file.
+Build with the same board/flash layout as the installed device.
